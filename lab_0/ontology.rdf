@@ -1,0 +1,2717 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/"
+     xml:base="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:untitled-ontology-11="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canBuildBuilding -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canBuildBuilding">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Building"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canCreateHelper -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canCreateHelper">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#MainCharacter"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canDepriveFreedom -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canDepriveFreedom">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#MainCharacter"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canHealFollower -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canHealFollower">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#MainCharacter"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canPlayDice -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canPlayDice">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canSacrifice -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canSacrifice">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#MainCharacter"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canWinFight -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canWinFight">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+                    <owl:Class>
+                        <owl:complementOf>
+                            <owl:Class>
+                                <owl:unionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Badguy"/>
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ExtraCharacters"/>
+                                </owl:unionOf>
+                            </owl:Class>
+                        </owl:complementOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Badguy"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canWorkIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canWorkIn">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Workplace"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#cantRecruit -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#cantRecruit">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#MainCharacter"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Ability"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasBoost -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasBoost">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Weapon"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Boost"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasCondition -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasCondition">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#MainCharacter"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Condition"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasResource -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasResource">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Resource"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasRubish -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasRubish">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasResource"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#RubishResource"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasWeapon -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasWeapon">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#MainCharacter"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#MainCharacter"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Weapon"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#mustWork -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#mustWork">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Workplace"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#requireResource -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#requireResource">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Building"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Resource"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#boostPower -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#boostPower">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Boost"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canPray -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canPray">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasExtraPower -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasExtraPower">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Weapon"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasHealth -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasHealth">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Badguy"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasPower -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasPower">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Weapon"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#isAvailable -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#isAvailable">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#isFree -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#isFree">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#mustPray -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#mustPray">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#mustWorkFarm -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#mustWorkFarm">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Ability -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Ability"/>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Badguy -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Badguy">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Boost -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Boost"/>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Building -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Building"/>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Condition -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Condition"/>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ExtraCharacters -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ExtraCharacters">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#MainCharacter -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#MainCharacter">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Resource -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Resource"/>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#RubishResource -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#RubishResource">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Resource"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Weapon -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Weapon"/>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Workplace -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Workplace">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Building"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#work -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#work">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Ability"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Bear -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Bear">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+        <rdf:type>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#cultivate"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#pray"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasCondition"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hungry"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasCondition"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ok"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#create_building"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasResource"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#web"/>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Fox -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Fox">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+        <rdf:type>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#pray"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#saw"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasCondition"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#tired"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdf:type>
+        <rdf:type>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasResource"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#stone"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasResource"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#web"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasResource"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#wood"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Heket -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Heket">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Badguy"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasHealth"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</owl:hasValue>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Hippo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Hippo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+        <rdf:type>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#cultivate"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#pray"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasCondition"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hungry"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdf:type>
+        <rdf:type>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasResource"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#stone"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasResource"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#web"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasResource"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#wood"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Kallamar -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Kallamar">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Badguy"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasHealth"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</owl:hasValue>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#KnucklebonePlayer -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#KnucklebonePlayer">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ExtraCharacters"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#play_dice"/>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Lamb -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Lamb">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#MainCharacter"/>
+        <rdf:type>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#create_building"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#deprive_the_freedom"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#fight"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#heal"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#play_dice"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#recruit_follower"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#sacrifice"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasCondition"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ok"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasRubish"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#gold"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasWeapon"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#superpower"/>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Leshy -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Leshy">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Badguy"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasHealth"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</owl:hasValue>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Narinder -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Narinder">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Badguy"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasHealth"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">200</owl:hasValue>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Shamura -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Shamura">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Badguy"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasHealth"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">100</owl:hasValue>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Unicorn -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Unicorn">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+        <rdf:type>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#pray"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasCondition"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ok"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Wolf -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Wolf">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+        <rdf:type>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#dig"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#pray"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasCondition"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#unprayful"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Zebra -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Zebra">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+        <rdf:type>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#cultivate"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#fight"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#pray"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasCondition"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ill"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#axe -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#axe">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Weapon"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasBoost"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#bane"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasPower"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</owl:hasValue>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#bane -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#bane">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Boost"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#boostPower"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</owl:hasValue>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#cell -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#cell">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Building"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#requireResource"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#stone"/>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#church -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#church">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Workplace"/>
+        <rdf:type>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#requireResource"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#stone"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#requireResource"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#wood"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#create_building -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#create_building">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Ability"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#cultivate -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#cultivate">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#work"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#default -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#default">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Boost"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#boostPower"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:hasValue>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#deprive_the_freedom -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#deprive_the_freedom">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Ability"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#dig -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#dig">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#work"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#disobedient -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#disobedient">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Condition"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#farm -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#farm">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Workplace"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#requireResource"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#wood"/>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#fight -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#fight">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Ability"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#fish -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#fish">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#RubishResource"/>
+        <owl:differentFrom rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#gold"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#follower_house -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#follower_house">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Building"/>
+        <rdf:type>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#requireResource"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#stone"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#requireResource"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#web"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#requireResource"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#wood"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#godly -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#godly">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Boost"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#boostPower"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</owl:hasValue>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#gold -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#gold">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#RubishResource"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#heal -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#heal">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#work"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hospital -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hospital">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Workplace"/>
+        <rdf:type>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#requireResource"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#stone"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#requireResource"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#wood"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hungry -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hungry">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Condition"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ill -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ill">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Condition"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#iron -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#iron">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Resource"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#mine -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#mine">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Workplace"/>
+        <rdf:type>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#requireResource"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#iron"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#requireResource"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#stone"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#necromantic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#necromantic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Boost"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#boostPower"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</owl:hasValue>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ok -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ok">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Condition"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#play_dice -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#play_dice">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Ability"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#pray -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#pray">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#work"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#recruit_follower -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#recruit_follower">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Ability"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#sacrifice -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#sacrifice">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Ability"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#saw -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#saw">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#work"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#sawmill -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#sawmill">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Building"/>
+        <rdf:type>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#requireResource"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#stone"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#requireResource"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#wood"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#stone -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#stone">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Resource"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#superpower -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#superpower">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Weapon"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasBoost"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#default"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasPower"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">100</owl:hasValue>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#sword -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#sword">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Weapon"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasPower"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</owl:hasValue>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#tired -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#tired">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Condition"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#unprayful -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#unprayful">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Condition"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#vampiric -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#vampiric">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Boost"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#boostPower"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</owl:hasValue>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#web -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#web">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Resource"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#wood -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#wood">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Resource"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#zealous -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#zealous">
+        <rdf:type rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Boost"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#boostPower"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">40</owl:hasValue>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Ability"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Boost"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Building"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Condition"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Resource"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Weapon"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Badguy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ExtraCharacters"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#MainCharacter"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Bear"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Fox"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Hippo"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Unicorn"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Wolf"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Zebra"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Heket"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Kallamar"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Leshy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Narinder"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Shamura"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#axe"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#superpower"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#sword"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#bane"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#default"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#godly"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#necromantic"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#vampiric"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#zealous"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#cell"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#church"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#farm"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#follower_house"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hospital"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#mine"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#sawmill"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#create_building"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#deprive_the_freedom"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#fight"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#play_dice"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#recruit_follower"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#sacrifice"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#deprive_the_freedom"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#disobedient"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hungry"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ill"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ok"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#tired"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#unprayful"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hungry"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ill"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ok"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#tired"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#unprayful"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#iron"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#stone"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#web"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#wood"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/badguy">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/weapon">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/boost">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/weapVal">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/boostVal">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/healthPoints">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/totalPower">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/building">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/resource">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player1">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player2">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/power">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>can_win_fight</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Badguy"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/badguy"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasWeapon"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/weapon"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasBoost"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/weapon"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/boost"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player"/>
+                                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#fight"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                        <rdf:first>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasPower"/>
+                                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/weapon"/>
+                                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/weapVal"/>
+                                                            </rdf:Description>
+                                                        </rdf:first>
+                                                        <rdf:rest>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                                <rdf:first>
+                                                                    <rdf:Description>
+                                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#boostPower"/>
+                                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/boost"/>
+                                                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/boostVal"/>
+                                                                    </rdf:Description>
+                                                                </rdf:first>
+                                                                <rdf:rest>
+                                                                    <rdf:Description>
+                                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                                        <rdf:first>
+                                                                            <rdf:Description>
+                                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasHealth"/>
+                                                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/badguy"/>
+                                                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/healthPoints"/>
+                                                                            </rdf:Description>
+                                                                        </rdf:first>
+                                                                        <rdf:rest>
+                                                                            <rdf:Description>
+                                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                                                <rdf:first>
+                                                                                    <rdf:Description>
+                                                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                                                                                        <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#add"/>
+                                                                                        <swrl:arguments rdf:parseType="Collection">
+                                                                                            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/totalPower"/>
+                                                                                            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/boostVal"/>
+                                                                                            <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/weapVal"/>
+                                                                                        </swrl:arguments>
+                                                                                    </rdf:Description>
+                                                                                </rdf:first>
+                                                                                <rdf:rest>
+                                                                                    <rdf:Description>
+                                                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                                                        <rdf:first>
+                                                                                            <rdf:Description>
+                                                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                                                                                                <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThanOrEqual"/>
+                                                                                                <swrl:arguments rdf:parseType="Collection">
+                                                                                                    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/totalPower"/>
+                                                                                                    <rdf:Description rdf:about="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/healthPoints"/>
+                                                                                                </swrl:arguments>
+                                                                                            </rdf:Description>
+                                                                                        </rdf:first>
+                                                                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                                                    </rdf:Description>
+                                                                                </rdf:rest>
+                                                                            </rdf:Description>
+                                                                        </rdf:rest>
+                                                                    </rdf:Description>
+                                                                </rdf:rest>
+                                                            </rdf:Description>
+                                                        </rdf:rest>
+                                                    </rdf:Description>
+                                                </rdf:rest>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canWinFight"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/badguy"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>can_build_building</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#create_building"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Building"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/building"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasResource"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/resource"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#requireResource"/>
+                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/building"/>
+                                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/resource"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                        <rdf:first>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasCondition"/>
+                                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player"/>
+                                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ok"/>
+                                                            </rdf:Description>
+                                                        </rdf:first>
+                                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                    </rdf:Description>
+                                                </rdf:rest>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canBuildBuilding"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/building"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>follower_can_work</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Building"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/building"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasCondition"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ok"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canWorkIn"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/building"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>can_deprive_freedom_desobedient</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Building"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#cell"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#deprive_the_freedom"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasCondition"/>
+                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#disobedient"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canDepriveFreedom"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#isFree"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                                <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</swrl:argument2>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>can_deprive_freedom_unpray</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Building"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#cell"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#deprive_the_freedom"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasCondition"/>
+                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#unprayful"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canDepriveFreedom"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#isFree"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                                <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</swrl:argument2>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>follower_must_pray</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Building"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#church"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasCondition"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ok"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#mustPray"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                        <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>follower_must_work_farm</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasCondition"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hungry"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Building"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#farm"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#cultivate"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#mustWorkFarm"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                        <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>can_heal</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasCondition"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ill"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Building"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hospital"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#heal"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canHealFollower"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>cant_create_spoiled_helper</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#isAvailable"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                        <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</swrl:argument2>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#recruit_follower"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#cantRecruit"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>cant_create_bad_helper</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#isFree"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                        <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</swrl:argument2>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#recruit_follower"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#cantRecruit"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>can_play_dice</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player1"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Character"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player2"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player1"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#play_dice"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player2"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#play_dice"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasRubish"/>
+                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player1"/>
+                                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/resource"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                        <rdf:first>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DifferentIndividualsAtom"/>
+                                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player1"/>
+                                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player2"/>
+                                                            </rdf:Description>
+                                                        </rdf:first>
+                                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                    </rdf:Description>
+                                                </rdf:rest>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canPlayDice"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player1"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/player2"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>can_sacrifice_hungry</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasCondition"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hungry"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#MainCharacter"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#sacrifice"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canSacrifice"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#isAvailable"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                                <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</swrl:argument2>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>can_sacrifice_ill</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasCondition"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#ill"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#MainCharacter"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#sacrifice"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canSacrifice"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#isAvailable"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                                <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</swrl:argument2>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>can_sacrifice_unprayful</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Follower"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasCondition"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#unprayful"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#MainCharacter"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasAbility"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#sacrifice"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#canSacrifice"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/lamb"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#isAvailable"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/follower"/>
+                                <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</swrl:argument2>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>has_extra_power</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#Weapon"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/weapon"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasBoost"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/weapon"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/boost"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#boostPower"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/boost"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/power"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11#hasExtraPower"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/weapon"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/georgijhabner/ontologies/2024/8/untitled-ontology-11/power"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

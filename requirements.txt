@@ -1,0 +1,5 @@
+numpy
+pandas
+matplotlib
+scikit-learn      # reference implementations for comparison only
+swiplserver       # lab_1: talks to SWI-Prolog
